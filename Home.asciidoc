@@ -1,5 +1,5 @@
 My first Neural NetWork. 
-
+bp.
 bq. Example:
 bq. model = Net(optimizer=Adam(learning_rate=0.0004))
 
