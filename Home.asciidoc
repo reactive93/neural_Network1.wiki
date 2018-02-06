@@ -1,6 +1,6 @@
 My first Neural NetWork. 
 
-Example:
+Example:p.
 model = Net(optimizer=Adam(learning_rate=0.0004))
 
 model.add(Node(neurons=200,inputs=51,activation=ReLU()))
