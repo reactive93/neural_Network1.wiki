@@ -1,0 +1,15 @@
+My first Neural NetWork. 
+
+Example:
+model = Net(optimizer=Adam(learning_rate=0.0004))
+
+model.add(Node(neurons=200,inputs=51,activation=ReLU()))
+model.add(Node(neurons=200,activation=ReLU()))
+model.add(Node(neurons=2,activation=SoftSign()))
+model.compile()
+
+model.fit(X,Y,epoch=700,batch_size=100,test_acc=(X_test,Y_test))
+
+predict = model.predict(X_test)
+
+acc = accuracy(Y_test,predict)
