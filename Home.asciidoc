@@ -13,3 +13,4 @@ model.fit(X,Y,epoch=700,batch_size=100,test_acc=(X_test,Y_test))
 predict = model.predict(X_test)
 
 acc = accuracy(Y_test,predict)
+pre.
